@@ -29,6 +29,13 @@ overrides:
     upstream_sha256: 13ebcd0ac1418acd79037b734e76877f985b0c33e64e1d8a2cf51ba0286ede9c
     local_sha256: 925a618c5235da007e63aae5eb8bb4539e57565f80e2bbed0b2b0141fc313de2
     acknowledged_at: "2026-12-02"
+  .github/workflows/update-citations.yml:
+    owner: alshedivat/al-folio
+    gem_version: "1.2"
+    upstream_path: .github/workflows/update-citations.yml
+    upstream_sha256: 58d5c9bd8f35979e48a647eaa6eeb967dd0b8ce118dd86ef95cb4c255970eb71
+    local_sha256: e920a0f55d0b7eb70baf6f9a50ba417b3f8a0c59fb5d088ffea60d660212edbb
+    acknowledged_at: "2026-12-02"
   .github/workflows/upgrade-check.yml:
     owner: alshedivat/al-folio
     gem_version: "1.2"
@@ -50,3 +57,10 @@ overrides:
     upstream_sha256: 6d4ac9171a68514bcd74304bf02c20621f8fa95204a7cd8f69899022a532e0ee
     local_sha256: fa1ad28e4e1706922dce12d78b3d478eecc97c484fafedd11ac4b3213d9f0bdc
     acknowledged_at: "2026-09-21"
+  requirements.txt:
+    owner: alshedivat/al-folio
+    gem_version: "1.2"
+    upstream_path: requirements.txt
+    upstream_sha256: a3f8ecf8817d07745c75d7d79f801f71ba934c7470e9c0ed84f653e04166bee2
+    local_sha256: ad8193e2aa24c96ac9ecd3a3f0d74cd6d9b877f29275230fa496f3d0feb77da0
+    acknowledged_at: "2026-12-02"

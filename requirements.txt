@@ -1,4 +1,6 @@
 nbconvert
 pyyaml
 rendercv[full]
+# scholarly 1.7.11 imports bibtexparser.bibdatabase, which bibtexparser 2.x removed.
+bibtexparser~=1.4
 scholarly
