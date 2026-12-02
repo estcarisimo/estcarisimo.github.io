@@ -75,8 +75,13 @@ nav_order: 4
     border-color: var(--global-theme-color);
     text-decoration: none;
   }
-  .package-chip .fab {
+  .package-chip .fab,
+  .package-chip .ai {
     font-size: 0.9em;
+  }
+  .package-chip img {
+    height: 1em;
+    width: auto;
   }
   .package-chip-reg {
     color: var(--global-text-color-light);
@@ -112,6 +117,17 @@ nav_order: 4
   </a>
   <a class="package-chip" href="https://estcarisimo.github.io/smoking-pi/packaging/" target="_blank" rel="noopener noreferrer">
     <i class="fab fa-linux" aria-hidden="true"></i><span>smoking-pi</span><span class="package-chip-reg">apt / brew</span>
+  </a>
+</div>
+
+## Datasets
+
+<div class="package-chips">
+  <a class="package-chip" href="https://huggingface.co/datasets/estcarisimo/state-owned-ases" target="_blank" rel="noopener noreferrer">
+    <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="" aria-hidden="true"><span>state-owned-ases</span><span class="package-chip-reg">Hugging Face</span>
+  </a>
+  <a class="package-chip" href="https://doi.org/10.5281/zenodo.24735044" target="_blank" rel="noopener noreferrer">
+    <i class="ai ai-zenodo" aria-hidden="true"></i><span>state-owned-ases</span><span class="package-chip-reg">Zenodo DOI</span>
   </a>
 </div>
 
