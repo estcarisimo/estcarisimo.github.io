@@ -15,4 +15,12 @@ crates:
 linkedin_username: esteban-carisimo-3a2743135 # your LinkedIn user name
 rss_icon: false # comment this line to hide the RSS icon
 scholar_userid: OOG8shsAAAAJ # your Google Scholar ID
+zenodo: # custom social; Zenodo has no public profile pages, so link a creator search
+  logo: ai ai-zenodo
+  title: Zenodo
+  url: https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Carisimo%2C%20Esteban%22
+huggingface: # custom social; no icon-font glyph exists, so use the official logo
+  logo: https://huggingface.co/front/assets/huggingface_logo-noborder.svg
+  title: Hugging Face
+  url: https://huggingface.co/estcarisimo
 x_username: estcarisimo # your X handle
