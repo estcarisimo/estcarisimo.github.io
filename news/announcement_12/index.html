@@ -11,7 +11,7 @@
 ",
         "headline": "Announcement_12",
         
-        "sameAs": [null,"https://github.com/estcarisimo","https://pypi.org/user/estcarisimo/","https://crates.io/users/estcarisimo","https://www.linkedin.com/in/esteban-carisimo-3a2743135","https://scholar.google.com/citations?user=OOG8shsAAAAJ","https://twitter.com/estcarisimo"],
+        "sameAs": [null,"https://github.com/estcarisimo","https://pypi.org/user/estcarisimo/","https://crates.io/users/estcarisimo","https://www.linkedin.com/in/esteban-carisimo-3a2743135","https://scholar.google.com/citations?user=OOG8shsAAAAJ","https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Carisimo%2C%20Esteban%22","https://huggingface.co/estcarisimo","https://twitter.com/estcarisimo"],
         
         "name": "Esteban Carisimo",
         "@context": "https://schema.org"
@@ -218,6 +218,20 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://scholar.google.com/citations?user=OOG8shsAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-zenodo',
+        title: 'Zenodo',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Carisimo%2C%20Esteban%22", "_blank");
+        },
+      },{
+        id: 'social-huggingface',
+        title: 'Huggingface',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://huggingface.co/estcarisimo", "_blank");
         },
       },{
         id: 'social-x',
