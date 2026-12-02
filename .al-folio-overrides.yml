@@ -5,37 +5,37 @@ overrides:
     owner: alshedivat/al-folio
     gem_version: "1.2"
     upstream_path: .github/workflows/axe.yml
-    upstream_sha256: a0bcad8ce0c35869725d2a223b7b06454fc15c0e545ced9e11b4923f8516e28d
-    local_sha256: 5eb6b67efdb4598d1f3bff5d603175c90c4b2d7567d38d4afff26ead9c5ec40e
-    acknowledged_at: "2026-10-23"
+    upstream_sha256: 4df831c4bb1f336bc757e497d1a1db759cef7b34cd2704be0d41d013c66d04ec
+    local_sha256: 78cc8449e9fec4d6e58a987718629c8708d06ade5bc48ee3fa35768c7a0364c9
+    acknowledged_at: "2026-12-02"
   .github/workflows/broken-links-site.yml:
     owner: alshedivat/al-folio
     gem_version: "1.2"
     upstream_path: .github/workflows/broken-links-site.yml
-    upstream_sha256: 8c256763454e9e497e2b16b90f18698174e0778e0e5688e2cab6a59f1caaadca
-    local_sha256: e066961a0eb0d3fed4a2e2704aebcb4751f9e480bafb427845916f6d09721afd
-    acknowledged_at: "2026-10-23"
+    upstream_sha256: 0ec47fdf09b72bc2c5d8d853f43f3c43585e3300a24249d195c826c390b9068c
+    local_sha256: 24b8b15564df401daf9729b5a8e84615d24d350f98886c61cf0ae1753db46800
+    acknowledged_at: "2026-12-02"
   .github/workflows/copilot-setup-steps.yml:
     owner: alshedivat/al-folio
     gem_version: "1.2"
     upstream_path: .github/workflows/copilot-setup-steps.yml
-    upstream_sha256: db481fb736ac7ad7bd85bac3adbc8313cb9004993dba4df0590ebdb09c10baa9
-    local_sha256: 34fc75c91165abf6adb01183a0afd4e52e00a3bc411cb3d2536cd5dd3a865865
-    acknowledged_at: "2026-10-23"
+    upstream_sha256: a90f60c52f92830e295d4a2b1a64a8e73ba95a29db9e19df523e6204fe82a506
+    local_sha256: e2c6973f1e3824489a2cded7b2b408d4f31e85c59ae460a4e5b1b55c3a71a286
+    acknowledged_at: "2026-12-02"
   .github/workflows/deploy.yml:
     owner: alshedivat/al-folio
     gem_version: "1.2"
     upstream_path: .github/workflows/deploy.yml
-    upstream_sha256: 6eacdf2e5f6185db8d044044574b34a993f3139c268daad9577a668bf789ffed
-    local_sha256: 38508b4d46c02eaf6dd154ead2068536ec95d73b4701fcdf7d7129574b7f1506
-    acknowledged_at: "2026-10-23"
+    upstream_sha256: 13ebcd0ac1418acd79037b734e76877f985b0c33e64e1d8a2cf51ba0286ede9c
+    local_sha256: 925a618c5235da007e63aae5eb8bb4539e57565f80e2bbed0b2b0141fc313de2
+    acknowledged_at: "2026-12-02"
   .github/workflows/upgrade-check.yml:
     owner: alshedivat/al-folio
     gem_version: "1.2"
     upstream_path: .github/workflows/upgrade-check.yml
-    upstream_sha256: c99cb35604c2ade184ec678e83cec86100d42795ab47aafb07af2330246dab07
-    local_sha256: c77bd71d596c8e102692b1730a606e317b263f42f5cb16e95c5c64fb65194b38
-    acknowledged_at: "2026-10-23"
+    upstream_sha256: e32148b7489473e767545274e1b0c5ab48dab278788b58934de10a3ef5e1e45f
+    local_sha256: bdb081bca1101345fc856e7a6b8a7cb452563dc3c212c10d773db4967779731a
+    acknowledged_at: "2026-12-02"
   _includes/footer.liquid:
     owner: al_folio_core
     gem_version: 1.0.15
