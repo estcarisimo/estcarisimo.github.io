@@ -1,9 +1,9 @@
 # Esteban Carisimo
 
-> Network protocols engineer at Cloudflare and Internet measurement
-> researcher (PhD, Universidad de Buenos Aires). Open-source tools for
-> congestion inference, IP-to-ASN mapping, k-core analysis of AS graphs
-> and latency monitoring.
+> Systems engineer and Internet researcher on Cloudflare's Protocols
+> team, working on HTTP/3 and QUIC performance, congestion control, and
+> quiche. Open-source tools for congestion inference, IP-to-ASN mapping,
+> k-core analysis of AS graphs and latency monitoring.
 
 Each project links to its own docs. Docs sites publish their own llms.txt.
 
